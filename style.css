@@ -26,6 +26,15 @@ body {
     background-repeat: no-repeat;
 }
 
+.animar{
+    display: block;
+    animation: surgirTodos 0.5s ease-out forwards;
+}
+
+.hide {
+    display: none;
+}
+
 /* Header */
 
 header {
@@ -38,7 +47,7 @@ header {
 }
 
 nav {
-    /* padding: 15px; */
+    padding: 15px;
     display: flex;
     gap: 45px;
 }
@@ -78,15 +87,16 @@ nav a:hover::before {
 }
 
 .marcador {
-    position: relative;
+    position: absolute;
+    right: 15px;
+    top: 15px;
     color: var(--branco);
-    justify-content: end;
     background: var(--cinza);
     padding: 15px;
     border-top-left-radius: 30px;
     border-bottom-left-radius: 30px;
     border-right: var(--verde) solid 5px;
-
+    z-index: 999;
 }
 
 .pgAtv {
@@ -141,5 +151,15 @@ article p {
     } to {
         opacity: 1;
         transform: translateX(0px);
+    }
+}
+
+@keyframes surgirTodos {
+    from {
+        opacity: 0;
+        transform: translateY(-50px);
+    } to {
+        opacity: 1;
+        transform: translateY(0px);
     }
 }
