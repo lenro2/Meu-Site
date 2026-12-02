@@ -111,6 +111,7 @@ article {
     border-radius: 15px;
     width: 125px;
     height: 125px;
+    animation: surgir 0.5s ease-out  forwards;
 }
 
 article a {
@@ -124,9 +125,21 @@ article p {
     color: var(--branco-poluição);
 }
 
-.seglink {
+.segLink {
     justify-content: center;
     color: var(--cinza-claro);
     font-size: small;
     margin-top: auto;
+}
+
+/* animação */
+
+@keyframes surgir {
+    from {
+        opacity: 0;
+        transform: translateX(-50px);
+    } to {
+        opacity: 1;
+        transform: translateX(0px);
+    }
 }
