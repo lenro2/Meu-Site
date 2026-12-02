@@ -18,6 +18,8 @@
 
 body {
     background-image: url(imagens/6260518.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
 }
 
 /* Header */
