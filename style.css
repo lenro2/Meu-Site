@@ -2,13 +2,13 @@
     --branco: #e4e4e4;
     --cinza: #464646;
     --preto: rgb(0, 0, 0);
-    --verde: rgba(24, 133, 69, 0.6);
+    --verde: rgba(31, 245, 120, 0.6);
     --roxo:  rgb(125, 6, 136);
     --roxo-alpha: rgba(125, 6, 136, 0.6);
     --marrom-escuro: rgb(75, 45, 21);
-    --vermelho: rgb(207, 66, 66);
+    --vermelho: rgb(255, 151, 151);
     --ciano-alpha-fraco: rgba(43, 238, 245, 0.3);
-    --ciano-alpha-forte: rgba(43, 238, 245, 0.8);
+    --ciano-alpha-forte: rgba(116, 234, 238, 0.8);
 }
 
 * {
@@ -29,7 +29,7 @@ header {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    border-bottom: rgb(158, 85, 25) solid 3px;
+    /* border-bottom: rgb(158, 85, 25) solid 3px; */
     padding: 5px 15px;
 }
 
@@ -63,8 +63,10 @@ nav a::before{
 
 nav a:hover {
     text-decoration: none;
+    /* font-size: 25px; */
+    -webkit-text-stroke: 0.5px var(--roxo);
     color: var(--vermelho);
-    transform: translateY(-3px);
+    transform: translateY(-3px) scale(1.5);
 }
 
 nav a:hover::before {
@@ -73,6 +75,7 @@ nav a:hover::before {
 }
 
 .marcador {
+    position: relative;
     color: var(--branco);
     justify-content: end;
     background: var(--cinza);
@@ -81,6 +84,15 @@ nav a:hover::before {
     border-bottom-left-radius: 30px;
     border-right: var(--verde) solid 5px;
 
+}
+
+.marcador::before {
+    position: absolute;
+
+}
+
+.pgAtv {
+    color: var(--verde);
 }
 
 /* Article */
