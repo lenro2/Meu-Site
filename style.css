@@ -40,7 +40,7 @@ nav {
 nav a {
     position: relative;
     text-decoration: none;
-    color: var(--preto);
+    color: var(--branco);
     transition: transform 0.3s ease, color 0.3s ease;
 }
 
