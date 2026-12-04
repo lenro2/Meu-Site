@@ -25,5 +25,5 @@ function showIcons() {
 }
 
 function legacy() {
-    window.location.href = "pc.bridge://legacy";
+    window.location.href = "pcbridge://legacy";
 }
