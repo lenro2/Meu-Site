@@ -1,0 +1,12 @@
+<article>
+    <a href="" onclick="window.open(this.href, 'janela', 'width=600,height=400'); return false" target="_blank">
+        <h2></h2>
+        <p>.</p>
+        <a href="" class="segLink" onclick="window.open(this.href, 'janela', 'width=600,height=400'); return false" target="_blank"></a>
+    </a>
+</article>
+
+<article onclick="">
+    <h2></h2>
+    <p>.</p>
+</article>

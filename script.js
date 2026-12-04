@@ -23,3 +23,7 @@ function hideIcons() {
 function showIcons() {
     window.location.href = "pcbridge://show";
 }
+
+function legacy() {
+    window.location.href = "pc.bridge://legacy";
+}
